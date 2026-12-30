@@ -1332,3 +1332,14 @@ body::before {
         grid-column: auto;
     }
 }
+
+/* The side icons need a free margin. On narrower screens the footer shows them instead. */
+@media (max-width: 1360px) {
+    .social-sidebar {
+        display: none;
+    }
+
+    .footer-social {
+        display: flex;
+    }
+}
