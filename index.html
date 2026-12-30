@@ -41,6 +41,7 @@
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#home" class="nav-link active">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#expertise" class="nav-link">Expertise</a></li>
                 <li><a href="#experience" class="nav-link">Experience</a></li>
                 <li><a href="#certificates" class="nav-link">Certificates</a></li>
@@ -92,6 +93,7 @@
             <h2 class="hero-title glitch" data-text="Cybersecurity Graduate">Cybersecurity Graduate</h2>
             <p class="hero-subtitle">GRC • Penetration Testing • Digital Forensics</p>
             <a href="assets/Mohamed Alkhamisy CV.pdf" target="_blank" class="cta-button">View my CV</a>
+            <a href="https://github.com/IkudoJR" target="_blank" class="cta-button cta-outline">GitHub</a>
         </div>
     </section>
 
@@ -116,6 +118,91 @@
                 <div class="about-image fade-in">
                     <div class="image-container">
                         <img src="assets/about-me.jpg" alt="Mohamed Alkhamisy" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title fade-in">Projects</h2>
+
+            <div class="project-feature fade-in">
+                <a href="https://github.com/IkudoJR/GRC-System" target="_blank" class="feature-image">
+                    <img src="assets/grc-dashboard.png" alt="GRC Platform dashboard showing risks by severity, controls by status and compliance status" loading="lazy">
+                </a>
+                <div class="feature-text">
+                    <span class="project-subtitle">Final year project</span>
+                    <h3>GRC Platform</h3>
+                    <p class="project-description">A web app that keeps assets, risks, controls and compliance in one place.
+                        Every risk is linked to the assets it affects and the controls that reduce it, and controls map to
+                        ISO 27001, PCI DSS, SOC 2 and GDPR.</p>
+                    <div class="tech-badges">
+                        <span class="tech-badge">Node.js</span>
+                        <span class="tech-badge">PostgreSQL</span>
+                        <span class="tech-badge">ISO 27001</span>
+                    </div>
+                    <a href="https://github.com/IkudoJR/GRC-System" target="_blank" class="github-button">View on GitHub</a>
+                </div>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <h3>Risk Assessment</h3>
+                        <span class="project-subtitle">Simulated case study</span>
+                    </div>
+                    <p class="project-description">12 security findings turned into an 11-risk register for a fictional software company, with treatment plans and a one-page executive summary.</p>
+                    <div class="project-tech">
+                        <div class="tech-badges">
+                            <span class="tech-badge">NIST SP 800-30</span>
+                            <span class="tech-badge">Risk Register</span>
+                        </div>
+                        <a href="https://github.com/IkudoJR/grc-case-studies#1-risk-assessment-avenloft" target="_blank" class="github-button">View on GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <h3>ISMS Framework</h3>
+                        <span class="project-subtitle">Case study</span>
+                    </div>
+                    <p class="project-description">An ISO 27001 framework for a microfinance company: risk register, Annex A mapping, secure architecture, policies and an awareness plan.</p>
+                    <div class="project-tech">
+                        <div class="tech-badges">
+                            <span class="tech-badge">ISO 27001</span>
+                            <span class="tech-badge">Annex A</span>
+                        </div>
+                        <a href="https://github.com/IkudoJR/grc-case-studies#2-isms-framework-finedge" target="_blank" class="github-button">View on GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <h3>Windows Server Lab</h3>
+                        <span class="project-subtitle">Home lab</span>
+                    </div>
+                    <p class="project-description">A Windows domain that I built, broke and repaired: two domain controllers, Group Policy, auditing, BitLocker and VPN.</p>
+                    <div class="project-tech">
+                        <div class="tech-badges">
+                            <span class="tech-badge">Active Directory</span>
+                            <span class="tech-badge">PowerShell</span>
+                        </div>
+                        <a href="https://github.com/IkudoJR/windows-server-lab" target="_blank" class="github-button">View on GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <div class="project-header">
+                        <h3>Crypto</h3>
+                        <span class="project-subtitle">Ransomware proof of concept</span>
+                    </div>
+                    <p class="project-description">A research project that shows how ransomware encrypts files at a low level. For education only.</p>
+                    <div class="project-tech">
+                        <div class="tech-badges">
+                            <span class="tech-badge">C++</span>
+                            <span class="tech-badge">x86 Assembly</span>
+                        </div>
+                        <a href="https://github.com/IkudoJR/Crypto" target="_blank" class="github-button">View on GitHub</a>
                     </div>
                 </div>
             </div>
@@ -188,8 +275,16 @@
                     <h3>Programming & Scripting</h3>
                     <ul class="skill-list">
                         <li>C, C++, Assembly</li>
-                        <li>Python, bash</li>
+                        <li>Python, Bash</li>
                         <li>PHP, MySQL, JavaScript</li>
+                    </ul>
+                </div>
+                <div class="skill-card skill-wide fade-in">
+                    <h3>Systems & Networks</h3>
+                    <ul class="skill-list">
+                        <li>Windows Server, Active Directory, Group Policy</li>
+                        <li>Networking at CCNA level: VLANs, DNS, DHCP, VPN</li>
+                        <li>Linux, hardware and user support</li>
                     </ul>
                 </div>
             </div>
@@ -289,7 +384,6 @@
             <h2 class="section-title fade-in">Experience</h2>
 
             <!-- Specialized Training Subsection -->
-            <h3 class="subsection-title fade-in">Work & Training</h3>
             <div class="timeline">
                 <div class="timeline-item fade-in">
                     <div class="timeline-dot"></div>
@@ -322,9 +416,8 @@
                         <span class="timeline-year">2025</span>
                         <h3>GRC Bootcamp</h3>
                         <h4>WE Innovate - ZeroSploit</h4>
-                        <p>Completed an intensive 120-hour deep dive into the full GRC landscape. The program focused
-                            heavily on real-world scenarios, through comprehensive scenario-based tasks, simulating
-                            real-world governance, risk, and compliance challenges.</p>
+                        <p>A 120-hour program covering risk management, ISO 27001, security policies and compliance. The
+                            final project was an ISO 27001 framework for a case-study company.</p>
                         <a href="assets/GRC Bootcamp.pdf" target="_blank" title="GRC Bootcamp"
                             class="timeline-button">View Certificate</a>
                     </div>
@@ -336,78 +429,13 @@
                         <span class="timeline-year">2024</span>
                         <h3>Web Development & Security Internship</h3>
                         <h4>Eye Advertising</h4>
-                        <p>Developed and maintained multiple web applications alongside expert teams, with a specific
-                            focus on implementing security controls and optimizing performance.</p>
+                        <p>Built and managed 4 WordPress websites, hardened them to reduce their attack surface, and fixed
+                            backend issues.</p>
                         <a href="assets/Eye Internship.pdf" target="_blank" class="timeline-button">View Certificate</a>
                     </div>
                 </div>
             </div>
 
-            <!-- Projects Subsection -->
-            <h3 class="subsection-title fade-in">Projects</h3>
-            <div class="projects-grid">
-                <div class="project-card fade-in">
-                    <div class="project-header">
-                        <h3>GRC Platform</h3>
-                        <span class="project-subtitle">Web App</span>
-                    </div>
-                    <p class="project-description">Tracks assets, risks and controls, and maps controls to ISO 27001, PCI DSS, SOC 2 and GDPR, with a risk dashboard and role-based access.</p>
-                    <div class="project-tech">
-                        <div class="tech-badges">
-                            <span class="tech-badge">Node.js</span>
-                            <span class="tech-badge">PostgreSQL</span>
-                            <span class="tech-badge">ISO 27001</span>
-                        </div>
-                        <a href="https://github.com/IkudoJR/GRC-System" target="_blank" class="github-button">View on Github</a>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-header">
-                        <h3>Risk Assessment</h3>
-                        <span class="project-subtitle">Simulated Case Study</span>
-                    </div>
-                    <p class="project-description">An 11-risk register for a fictional software company, rated with NIST SP 800-30, with treatment plans and a one-page executive summary.</p>
-                    <div class="project-tech">
-                        <div class="tech-badges">
-                            <span class="tech-badge">NIST SP 800-30</span>
-                            <span class="tech-badge">Risk Register</span>
-                        </div>
-                        <a href="https://drive.google.com/file/d/14CCBjQ_HkYE9-wG1FuO9z__kPCm7ausa/view?usp=sharing" target="_blank" class="github-button">View Document</a>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-header">
-                        <h3>Crypto</h3>
-                        <span class="project-subtitle">Ransomware PoC</span>
-                    </div>
-                    <p class="project-description">Encryption / Decryption hidden software that works in Windows and
-                        Linux using XOR algorithm</p>
-                    <div class="project-tech">
-                        <div class="tech-badges">
-                            <span class="tech-badge">C++</span>
-                            <span class="tech-badge">Assembly</span>
-                        </div>
-                        <a href="https://github.com/IkudoJR/Crypto" target="_blank" class="github-button">View on
-                            Github</a>
-                    </div>
-                </div>
-                <div class="project-card fade-in">
-                    <div class="project-header">
-                        <h3>ISMS Framework</h3>
-                        <span class="project-subtitle">InfoSec Management System</span>
-                    </div>
-                    <p class="project-description">Comprehensive ISMS documentation and security framework aligned with
-                        ISO 27001 standards.</p>
-                    <div class="project-tech">
-                        <div class="tech-badges">
-                            <span class="tech-badge">ISO 27001</span>
-                            <span class="tech-badge">Risk Management</span>
-                        </div>
-                        <a href="https://drive.google.com/file/d/172pwjlkFAoyAUJGgw_cw_0XNJvPCzn6_/view?usp=sharing"
-                            target="_blank" class="github-button">View Document</a>
-                    </div>
-                </div>
-            </div>
         </div>
     </section>
 
